@@ -1,0 +1,26 @@
+/* Sunny Patch v4 — page chrome around the canvas. The game itself
+   draws everything on the canvas; this only centres it. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #1d3d22;
+  font-family: system-ui, sans-serif;
+}
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 8px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #7ec850;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.hint {
+  color: #cfe8cf;
+  font-size: 14px;
+  margin: 8px 4px 0;
+}
